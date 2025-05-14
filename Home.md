@@ -16,9 +16,9 @@ Utilize o menu lateral (ou a lista de páginas) para navegar pelas diferentes se
 *   [**Modelo de Dados:**](https://github.com/LucasMGcode/Omini/wiki/Modelo-de-Dados) Diagramas e descrições das entidades do banco de dados (quando aplicável).
 *   [**Guia de Instalação e Configuração:**](https://github.com/LucasMGcode/Omini/wiki/Guia-de-Instala%C3%A7%C3%A3o) Passos para configurar o ambiente de desenvolvimento e executar o projeto.
 *   [**Guia de Contribuição:**](https://github.com/LucasMGcode/Omini/wiki/Guia-de-Contribuicao) Diretrizes para novos colaboradores (se aplicável).
-*   [**Perfis de Usuário:**]() Descrição dos diferentes tipos de usuários e suas permissões.
-*   [**Funcionalidades:**]() Detalhamento das principais funcionalidades do sistema.
-*   [**Regras de Negócio:**]() Lógicas e restrições específicas do domínio do problema.
-*   [**Glossário:**]() Definição de termos técnicos e específicos do projeto.
+*   **Perfis de Usuário:** Descrição dos diferentes tipos de usuários e suas permissões.
+*   **Funcionalidades:** Detalhamento das principais funcionalidades do sistema.
+*   **Regras de Negócio:** Lógicas e restrições específicas do domínio do problema.
+*   **Glossário:** Definição de termos técnicos e específicos do projeto.
 
 Este espaço é colaborativo e será continuamente atualizado à medida que o projeto avança. Sinta-se à vontade para explorar e contribuir!
