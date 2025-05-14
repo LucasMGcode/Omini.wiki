@@ -10,12 +10,12 @@ O Omini é um sistema web projetado para otimizar a gestão de estoque de materi
 
 Utilize o menu lateral (ou a lista de páginas) para navegar pelas diferentes seções da documentação. Aqui você encontrará informações detalhadas sobre:
 
-*   [**Visão Geral do Projeto:**](https://github.com/LucasMGcode/Omini/wiki/Arquitetura-do-Sistema) Objetivos, escopo e justificativa.
-*   [**Requisitos:**]() Funcionais e não funcionais, baseados nas especificações e histórias de usuário.
-*   [**Arquitetura do Sistema:**]() Detalhes sobre a arquitetura backend e frontend (quando aplicável).
-*   [**Modelo de Dados:**]() Diagramas e descrições das entidades do banco de dados (quando aplicável).
+*   [**Visão Geral do Projeto:**](https://github.com/LucasMGcode/Omini/wiki/Vis%C3%A3o-Geral-do-Projeto-Omini) Objetivos, escopo e justificativa.
+*   **Requisitos:** [Funcionais](https://github.com/LucasMGcode/Omini/wiki/Requisitos-Funcionais) e [não funcionais](https://github.com/LucasMGcode/Omini/wiki/Requisitos-N%C3%A3o-Funcionais), baseados nas especificações e histórias de usuário.
+*   [**Arquitetura do Sistema:**](https://github.com/LucasMGcode/Omini/wiki/Arquitetura-do-Sistema) Detalhes sobre a arquitetura backend e frontend (quando aplicável).
+*   [**Modelo de Dados:**](https://github.com/LucasMGcode/Omini/wiki/Modelo-de-Dados) Diagramas e descrições das entidades do banco de dados (quando aplicável).
 *   [**Guia de Instalação e Configuração:**]() Passos para configurar o ambiente de desenvolvimento e executar o projeto.
-*   [**Guia de Contribuição:**]() Diretrizes para novos colaboradores (se aplicável).
+*   [**Guia de Contribuição:**](https://github.com/LucasMGcode/Omini/wiki/Guia-de-Contribuicao) Diretrizes para novos colaboradores (se aplicável).
 *   [**Perfis de Usuário:**]() Descrição dos diferentes tipos de usuários e suas permissões.
 *   [**Funcionalidades:**]() Detalhamento das principais funcionalidades do sistema.
 *   [**Regras de Negócio:**]() Lógicas e restrições específicas do domínio do problema.
