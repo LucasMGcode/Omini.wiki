@@ -14,7 +14,7 @@ Utilize o menu lateral (ou a lista de páginas) para navegar pelas diferentes se
 *   **Requisitos:** [Funcionais](https://github.com/LucasMGcode/Omini/wiki/Requisitos-Funcionais) e [não funcionais](https://github.com/LucasMGcode/Omini/wiki/Requisitos-N%C3%A3o-Funcionais), baseados nas especificações e histórias de usuário.
 *   [**Arquitetura do Sistema:**](https://github.com/LucasMGcode/Omini/wiki/Arquitetura-do-Sistema) Detalhes sobre a arquitetura backend e frontend (quando aplicável).
 *   [**Modelo de Dados:**](https://github.com/LucasMGcode/Omini/wiki/Modelo-de-Dados) Diagramas e descrições das entidades do banco de dados (quando aplicável).
-*   [**Guia de Instalação e Configuração:**]() Passos para configurar o ambiente de desenvolvimento e executar o projeto.
+*   [**Guia de Instalação e Configuração:**](https://github.com/LucasMGcode/Omini/wiki/Guia-de-Instala%C3%A7%C3%A3o) Passos para configurar o ambiente de desenvolvimento e executar o projeto.
 *   [**Guia de Contribuição:**](https://github.com/LucasMGcode/Omini/wiki/Guia-de-Contribuicao) Diretrizes para novos colaboradores (se aplicável).
 *   [**Perfis de Usuário:**]() Descrição dos diferentes tipos de usuários e suas permissões.
 *   [**Funcionalidades:**]() Detalhamento das principais funcionalidades do sistema.
