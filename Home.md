@@ -10,15 +10,15 @@ O Omini é um sistema web projetado para otimizar a gestão de estoque de materi
 
 Utilize o menu lateral (ou a lista de páginas) para navegar pelas diferentes seções da documentação. Aqui você encontrará informações detalhadas sobre:
 
-*   **Visão Geral do Projeto:** Objetivos, escopo e justificativa.
-*   **Requisitos:** Funcionais e não funcionais, baseados nas especificações e histórias de usuário.
-*   **Arquitetura do Sistema:** Detalhes sobre a arquitetura backend e frontend (quando aplicável).
-*   **Modelo de Dados:** Diagramas e descrições das entidades do banco de dados (quando aplicável).
-*   **Guia de Instalação e Configuração:** Passos para configurar o ambiente de desenvolvimento e executar o projeto.
-*   **Guia de Contribuição:** Diretrizes para novos colaboradores (se aplicável).
-*   **Perfis de Usuário:** Descrição dos diferentes tipos de usuários e suas permissões.
-*   **Funcionalidades:** Detalhamento das principais funcionalidades do sistema.
-*   **Regras de Negócio:** Lógicas e restrições específicas do domínio do problema.
-*   **Glossário:** Definição de termos técnicos e específicos do projeto.
+*   [**Visão Geral do Projeto:**]() Objetivos, escopo e justificativa.
+*   [**Requisitos:**]() Funcionais e não funcionais, baseados nas especificações e histórias de usuário.
+*   [**Arquitetura do Sistema:**]() Detalhes sobre a arquitetura backend e frontend (quando aplicável).
+*   [**Modelo de Dados:**]() Diagramas e descrições das entidades do banco de dados (quando aplicável).
+*   [**Guia de Instalação e Configuração:**]() Passos para configurar o ambiente de desenvolvimento e executar o projeto.
+*   [**Guia de Contribuição:**]() Diretrizes para novos colaboradores (se aplicável).
+*   [**Perfis de Usuário:**]() Descrição dos diferentes tipos de usuários e suas permissões.
+*   [**Funcionalidades:**]() Detalhamento das principais funcionalidades do sistema.
+*   [**Regras de Negócio:**]() Lógicas e restrições específicas do domínio do problema.
+*   [**Glossário:**]() Definição de termos técnicos e específicos do projeto.
 
 Este espaço é colaborativo e será continuamente atualizado à medida que o projeto avança. Sinta-se à vontade para explorar e contribuir!
