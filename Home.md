@@ -10,7 +10,7 @@ O Omini é um sistema web projetado para otimizar a gestão de estoque de materi
 
 Utilize o menu lateral (ou a lista de páginas) para navegar pelas diferentes seções da documentação. Aqui você encontrará informações detalhadas sobre:
 
-*   [**Visão Geral do Projeto:**]() Objetivos, escopo e justificativa.
+*   [**Visão Geral do Projeto:**](https://github.com/LucasMGcode/Omini/wiki/Arquitetura-do-Sistema) Objetivos, escopo e justificativa.
 *   [**Requisitos:**]() Funcionais e não funcionais, baseados nas especificações e histórias de usuário.
 *   [**Arquitetura do Sistema:**]() Detalhes sobre a arquitetura backend e frontend (quando aplicável).
 *   [**Modelo de Dados:**]() Diagramas e descrições das entidades do banco de dados (quando aplicável).
