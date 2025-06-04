@@ -38,7 +38,7 @@ Antes de iniciar, certifique-se de que você possui as seguintes ferramentas ins
     A maneira mais fácil de configurar o SQL Server para desenvolvimento é usando Docker. O README do projeto sugere SQL Server 2019 ou 2022.
 
     *   **Criar um arquivo `docker-compose.yml` (se não existir na raiz do projeto Omini):**
-        Crie um arquivo chamado `docker-compose.yml` na raiz do diretório `Omini` com o seguinte conteúdo (ajuste a senha SA_PASSWORD conforme sua preferência):
+        Crie um arquivo chamado `docker-compose.yml` na raiz do diretório `Omini` com o seguinte conteúdo:
 
         ```yaml
         version: '3.8'
