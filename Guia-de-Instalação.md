@@ -33,7 +33,6 @@ Antes de iniciar, certifique-se de que você possui as seguintes ferramentas ins
     git clone https://github.com/LucasMGcode/Omini.git
     cd Omini
     ```
-    (Substitua `https://github.com/LucasMGcode/Omini.git` pela URL correta do seu repositório se for diferente).
 
 2.  **Configurar o Banco de Dados (SQL Server via Docker):**
     A maneira mais fácil de configurar o SQL Server para desenvolvimento é usando Docker. O README do projeto sugere SQL Server 2019 ou 2022.
