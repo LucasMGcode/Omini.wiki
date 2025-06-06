@@ -118,7 +118,7 @@ O README do projeto indica que o frontend é um projeto React separado, possivel
 1.  **Navegar até o Diretório do Frontend:**
     Se o projeto frontend já existir dentro do repositório clonado (ex: em uma pasta `Omini/frontend`), navegue até ele:
     ```bash
-    cd frontend
+    cd front
     ```
     Se o README indica que você precisa criar o projeto frontend (como no exemplo `npm create vite@latest frontend -- --template react`), siga essas instruções primeiro na raiz do `Omini` e depois entre na pasta `frontend` criada.
 
